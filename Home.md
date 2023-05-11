@@ -53,4 +53,4 @@ Hinnang töö lõpptulemusele:
 Programmi testimine:
 - Testimine oli lihtne, pidi lihtsalt mängu käima panema ja jälgima, kas kõik töötab. Kui midagi väljastati valesti, oli suureks abiks DeBugger.
 
-https://github.com/maxsebastianS/OOP23GolfiMang
+https://github.com/Mihkel-Kritsmann/GolfFX/wiki
